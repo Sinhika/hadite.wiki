@@ -8,7 +8,7 @@ The ore itself is native to Netherrack. Due to internal heat, the ore actually g
 When mined, which requires at least a stone (level 1) pick ax, a block of Hadite Coal Ore drops a chunk of Hadite Coal. These chunks of coal can be quite useful. Due to their density and sulphur content, Hadite Coal chunks burn hotter and much longer than standard coal. This is their primary use. A single piece of Hadite Coal will burn for over ten minutes. It burns a little longer than it takes a full stack of items to smelt in a furnace. (If using an Onyx Furnace, make sure you empty the output queue about half way through, as smelting will stop when the output queue hits a full stack.)  
 
 # Obtaining the Hadite Coal Mod
-Legitimate versions are posted at CurseForge, at   
+Legitimate versions are posted at CurseForge, at [https://www.curseforge.com/minecraft/mc-mods/akkamaddis-hadite-coal](https://www.curseforge.com/minecraft/mc-mods/akkamaddis-hadite-coal)  
 
 ## Required Dependencies
 * HaditeCoal for **Minecraft 1.14.4** to **1.16.1** requires **SimpleOres** and **Fusion** mods (It's an add-on, so of course it requires the base mods). 
