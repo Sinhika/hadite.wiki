@@ -7,6 +7,13 @@ The ore itself is native to Netherrack. Due to internal heat, the ore actually g
 
 When mined, which requires at least a stone (level 1) pick ax, a block of Hadite Coal Ore drops a chunk of Hadite Coal. These chunks of coal can be quite useful. Due to their density and sulphur content, Hadite Coal chunks burn hotter and much longer than standard coal. This is their primary use. A single piece of Hadite Coal will burn for over ten minutes. It burns a little longer than it takes a full stack of items to smelt in a furnace. (If using an Onyx Furnace, make sure you empty the output queue about half way through, as smelting will stop when the output queue hits a full stack.)  
 
+# Obtaining the Hadite Coal Mod
+Legitimate versions are posted at CurseForge, at   
+
+## Required Dependencies
+* HaditeCoal for **Minecraft 1.14.4** to **1.16.1** requires **SimpleOres** and **Fusion** mods (It's an add-on, so of course it requires the base mods). 
+* HaditeCoal for **Minecraft 1.16.3 and later** requires **SimpleCoreLib** and **Fusion**, with **SimpleOres** as an _optional_ dependency. You need a source of tin from some mod to make one of the alloys. 
+
 # Recipes
 ## Alloys  
 It has also been discovered that Hadite Coal can be used to make two alloys. If combined with an Iron ingot, using gunpowder as a catalyst, it makes Hadite Steel. Hadite Steel looks patinaed and corroded due to the sulfur and other noxious substances However, it is surprisingly durable, and so make good tools. Similarly, it can be combined with Tin, catalyzed with coal or charcoal, creating Gestankenzinn. Gestankenzinn looks rusty and corroded, but is more durable than Iron.  
@@ -26,3 +33,19 @@ In addition to being an excellent fuel, it is used in some recipes. Burning so w
 
 Further, due to the content of sulphur, Hadite Coal can be used in the Fusion Furnace to make gunpowder. If fused with a piece of flint, with a piece of regular coal or charcoal as a catalyst, it will make one pile of gunpowder.  
 ![hadite coal gunpowder recipe](https://raw.githubusercontent.com/Sinhika/hadite/1.18/images/gunpowder_recipe.jpg)
+
+# History
+
+This add-ons was originally coded by akkamaddi, for AleXndrTheGr8st's Simple Ores 2. akkamaddi could no longer maintain his code, and made it available to anyone who wanted to continue updating it. (Permission posts [here](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1444937-akkamaddis-additions-to-simple-ores-2?page=24#c480) and [here](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1444937-akkamaddis-additions-to-simple-ores-2?page=25#c485).)
+
+akkamaddi's original post is here that introduced the Additions. More or less complete documentation of the 1.7.10 versions is in my post here. The older versions, compatible with Simple Ores2 1.4.3, work with Forge build 1230. The newer versions, compatible with Simple Ores2 1.5.2+, require Forge build 1291 or later.
+
+Later, Sinhika ported this mod to 1.12.2, 1.15.2, 1.16.5, 1.18.x (and later, hopefully) 
+
+# Licensing
+
+Note on licensing: akkamaddi originally released the source of all his add-ons with a simple attribution requirement:
+
+    _All I ask it some degree of attribution if you use my code._ -- akkamaddi
+
+However, I am adding a great deal of my own work and code in porting this mod, and I am re-licensing the derived work under [the GNU LGPL](https://raw.githubusercontent.com/Sinhika/hadite/1.18/lgpl.txt), which does include an attribution requirement, so it is compatible with akkamaddi's requirement.
