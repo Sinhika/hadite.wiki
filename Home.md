@@ -38,7 +38,7 @@ Further, due to the content of sulphur, Hadite Coal can be used in the Fusion Fu
 
 This add-ons was originally coded by akkamaddi, for AleXndrTheGr8st's Simple Ores 2. akkamaddi could no longer maintain his code, and made it available to anyone who wanted to continue updating it. (Permission posts [here](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1444937-akkamaddis-additions-to-simple-ores-2?page=24#c480) and [here](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1444937-akkamaddis-additions-to-simple-ores-2?page=25#c485).)
 
-akkamaddi's original post is here that introduced the Additions. More or less complete documentation of the 1.7.10 versions is in my post here. The older versions, compatible with Simple Ores2 1.4.3, work with Forge build 1230. The newer versions, compatible with Simple Ores2 1.5.2+, require Forge build 1291 or later.
+akkamaddi's original post that introduced the Additions [is here](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1444937-akkamaddis-additions-to-simple-ores-2). More or less complete documentation of the 1.7.10 versions is in my post [here](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2153611-akkamaddis-additions-updated-for-1-15-2). The older versions, compatible with Simple Ores2 1.4.3, work with Forge build 1230. The newer versions, compatible with Simple Ores2 1.5.2+, require Forge build 1291 or later.
 
 Later, Sinhika ported this mod to 1.12.2, 1.15.2, 1.16.5, 1.18.x (and later, hopefully) 
 
@@ -46,6 +46,6 @@ Later, Sinhika ported this mod to 1.12.2, 1.15.2, 1.16.5, 1.18.x (and later, hop
 
 Note on licensing: akkamaddi originally released the source of all his add-ons with a simple attribution requirement:
 
-    _All I ask it some degree of attribution if you use my code._ -- akkamaddi
+_All I ask it some degree of attribution if you use my code._ -- akkamaddi
 
 However, I am adding a great deal of my own work and code in porting this mod, and I am re-licensing the derived work under [the GNU LGPL](https://raw.githubusercontent.com/Sinhika/hadite/1.18/lgpl.txt), which does include an attribution requirement, so it is compatible with akkamaddi's requirement.
